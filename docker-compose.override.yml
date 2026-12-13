@@ -2,7 +2,7 @@ services:
   nginx:
     ports: !override []
     networks:
-      iplan:
+      ipvlan:
         ipv4_address: 192.168.0.11
 
 networks:
