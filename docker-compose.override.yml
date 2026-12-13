@@ -1,0 +1,10 @@
+services:
+  nginx:
+    ports: !override []
+    networks:
+      iplan:
+        ipv4_address: 192.168.0.11
+
+networks:
+  ipvlan:
+    external: true
