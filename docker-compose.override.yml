@@ -2,6 +2,7 @@ services:
   nginx:
     ports: !override []
     networks:
+      default: {}
       ipvlan:
         ipv4_address: 192.168.0.11
 
