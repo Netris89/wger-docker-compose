@@ -2,16 +2,9 @@ services:
   nginx:
     ports: !override []
     networks:
-      default:
-      lan:
+      iplan:
         ipv4_address: 192.168.0.11
 
 networks:
-  lan:
-    driver: ipvlan
-    driver_opts:
-      parent: eth0
-    ipam:
-      config:
-        - subnet: 192.168.0.0/24
-          gateway: 192.168.0.1
+  ipvlan:
+    external: true
